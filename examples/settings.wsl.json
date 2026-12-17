@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [
+        { "type": "command", "command": "cd \"$CLAUDE_PROJECT_DIR\" && node ./cerberus.mts hook", "timeout": 10 }
+      ] }
+    ],
+    "UserPromptSubmit": [
+      { "hooks": [
+        { "type": "command", "command": "cd \"$CLAUDE_PROJECT_DIR\" && node ./cerberus.mts hook", "timeout": 10 }
+      ] }
+    ]
+  }
+}
